@@ -1,0 +1,13 @@
+# Abaikan artefak model yang besar
+*.pkl
+
+# Abaikan folder environment Python
+/venv/
+/.venv/
+/env/
+/.env/
+
+# Abaikan file cache Python
+__pycache__/
+*.pyc
+*.pyo
